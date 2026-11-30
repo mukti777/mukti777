@@ -8,7 +8,7 @@ Most of my learning comes from hands-on experience, experimenting with new techn
 
 - 🎓 **Education:** BCA Student at Butwal Kalika College, Tribhuvan University
 - 💻 **Working With:** Python, Django, Django REST Framework, Basic Linux
-- 🌱 **Currently Exploring:** JavaScript, Tailwind CSS, PostgreSQL, Django
+- 🌱 **Currently Exploring:** Tailwind CSS, PostgreSQL, Django
 - 🔨 **Currently:** Building web applications and improving my backend development skills
 - 🎯 **Interests:** Backend Development, APIs, Databases, Linux, and Web Technologies
 
@@ -23,7 +23,6 @@ Most of my learning comes from hands-on experience, experimenting with new techn
 ![](https://streak-stats.demolab.com/?user=mukti777&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mukti777&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=mukti777&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
